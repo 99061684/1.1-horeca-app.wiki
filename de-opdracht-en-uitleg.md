@@ -38,6 +38,7 @@ Als je iets anders dan 'fris', 'bier' of 'wijn' invult krijg je een melding ''U 
 Uw bestelling kan niet worden toegevoegd.' en dan ga je automatisch weer terug naar stap 1.
 
 ***** Uitbreiding met bitterballen bestellen *******
+
 Breid de JS applicatie uit zodat je ook schalen met bitterbalen kunt bestellen. Het proces bitterballen bestellen werkt als volgt:
 
 1. Je krijgt de vraag 'Welke bestelling wilt u toevoegen?'
