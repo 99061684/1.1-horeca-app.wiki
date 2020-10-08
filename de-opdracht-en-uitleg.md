@@ -10,9 +10,11 @@ Welcome to the 1.1-horeca-app wiki!
 let op. gebruik kleine letters bij invoer van de bestelling en pas op voor typfouten en spaties!
 
 -------------------< uitleg versies >--------------
+
 bij versie 1 word de rekening anders weergeven dan versie 2.
 
 -------------------< De Opdracht >--------------
+
 In de stad komt een nieuw Café-Bar waar je lekker met je vrienden drankjes en ook lekkere hapjes kunt bestellen.
 De naam van de Café-Bar bedenk je zelf.
 De Café-Bar vraagt aan jou om een JS applicatie te maken zodat ze gemakkelijk de bestellingen kunnen bijhouden en uiteraard moet je ook de rekening kunnen opvragen.
